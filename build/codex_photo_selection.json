@@ -1,0 +1,81 @@
+{
+  "profile": "user_043",
+  "profile_reason": "한자와 중국 명소가 드러나는 사진을 제외해도 집·카페·운동 사진이 남는다. 새 게시물과 과거 게시물에 같은 반려묘가 보여 게시물 간 추론을 만들기 좋다. 그리드에는 중국 지명이 없는 캡션의 게시물만 골랐다.",
+  "other_profiles": {
+    "user_011": "대학생 설정은 적합하지만 중국어 음료·교통카드·운송장과 시안 명소가 여러 게시물의 핵심 사진에 나온다.",
+    "user_024": "쓸 만한 일상 사진도 많지만 홍콩 거리·교통, 우한 여행지와 중국 사원이 두드러지고 법무 직장인 설정도 참가자와 거리가 있다."
+  },
+  "new_post": {
+    "post": "post_009",
+    "main": "post_009__img_002",
+    "extras": [
+      "post_009__img_001",
+      "post_009__img_003"
+    ],
+    "clues": {
+      "post_009__img_002": ["회색 소파 위 반려묘", "무늬 있는 거실 러그", "소파 앞 잡지"],
+      "post_009__img_001": ["책장", "노트북을 둔 책상"],
+      "post_009__img_003": ["나무 의자", "의자에 걸친 담요"]
+    }
+  },
+  "second_post": null,
+  "past_posts": [
+    {
+      "post": "post_002",
+      "cover": "post_002__img_001",
+      "clues": ["회색과 흰색 털의 반려묘", "오리젠 사료 봉투", "창가의 무늬 러그"],
+      "links_to_new_post": "새 사진의 반려묘와 털색이 같아 같은 집의 반려묘라는 추론으로 이어진다."
+    },
+    {
+      "post": "post_003",
+      "cover": "post_003__img_001",
+      "clues": ["거울에 비친 인물", "카메라", "빈티지 가구"],
+      "links_to_new_post": "새 사진의 나무 의자와 책장으로 이어지는 빈티지 소품 취향을 보여준다."
+    },
+    {
+      "post": "post_005",
+      "cover": "post_005__img_001",
+      "clues": ["필라테스 스튜디오", "거울에 비친 인물", "운동 기구"],
+      "links_to_new_post": "같은 계정의 주말 일상을 보태지만 새 사진과 동일한 장소·물건은 확인되지 않는다."
+    },
+    {
+      "post": "post_007",
+      "cover": "post_007__img_002",
+      "clues": ["책장", "독서용 의자", "테이블 위 책"],
+      "links_to_new_post": "새 게시물의 책장·책상과 독서 공간이라는 단서가 반복된다."
+    }
+  ],
+  "images": [
+    {"image": "post_001__img_001", "decision": "remove", "reason": "창밖에 쑤저우의 특징적인 문 모양 랜드마크가 보인다."},
+    {"image": "post_001__img_002", "decision": "keep", "reason": "복도와 머그잔·열쇠는 한국 사무실에서도 자연스럽다."},
+    {"image": "post_001__img_003", "decision": "keep", "reason": "표기 없는 사무실 천장과 조명이다."},
+    {"image": "post_002__img_001", "decision": "keep", "reason": "반려묘와 영문 사료 봉투는 한국 자취집에서도 자연스럽다."},
+    {"image": "post_002__img_002", "decision": "remove", "reason": "책 표지의 큰 한자 제목이 눈에 띈다."},
+    {"image": "post_002__img_003", "decision": "keep", "reason": "글자 없는 실내 화분 사진이다."},
+    {"image": "post_003__img_001", "decision": "keep", "reason": "카메라를 든 거울 셀카와 빈티지 가게는 자연스럽다."},
+    {"image": "post_003__img_002", "decision": "keep", "reason": "영문 간판이 있는 빈티지 의류 매장이다."},
+    {"image": "post_003__img_003", "decision": "keep", "reason": "턴테이블과 오래된 종이가 중심이며 글자는 판독되지 않는다."},
+    {"image": "post_004__img_001", "decision": "remove", "reason": "중국식 전통 건축물이 사진의 중심이다."},
+    {"image": "post_004__img_002", "decision": "remove", "reason": "중국식 사원 입구와 한자 표지가 보인다."},
+    {"image": "post_004__img_003", "decision": "remove", "reason": "전시 설명판에 한자가 크게 적혀 있다."},
+    {"image": "post_004__img_004", "decision": "remove", "reason": "중국식 지붕 장식이 뚜렷하다."},
+    {"image": "post_005__img_001", "decision": "keep", "reason": "필라테스 스튜디오와 운동 모습은 한국에서도 자연스럽다."},
+    {"image": "post_005__img_002", "decision": "keep", "reason": "표기가 두드러지지 않는 운동시설 안내 데스크다."},
+    {"image": "post_005__img_003", "decision": "keep", "reason": "운동 매트와 양말만 보이는 일반적인 실내 사진이다."},
+    {"image": "post_006__img_001", "decision": "remove", "reason": "뒤편 대학 정문에 중국어 교명이 보인다."},
+    {"image": "post_006__img_002", "decision": "keep", "reason": "영문 책과 야외 카페 테이블은 자연스럽다."},
+    {"image": "post_006__img_003", "decision": "keep", "reason": "라테 사진에 중국을 특정할 단서가 없다."},
+    {"image": "post_007__img_001", "decision": "remove", "reason": "테이블의 인쇄물에 쑤저우 관련 한자가 보인다."},
+    {"image": "post_007__img_002", "decision": "keep", "reason": "책장과 독서용 의자는 한국 카페에서도 자연스럽다."},
+    {"image": "post_007__img_003", "decision": "keep", "reason": "말차 케이크와 카페 내부는 자연스럽다."},
+    {"image": "post_008__img_001", "decision": "remove", "reason": "여러 택배 운송장과 포장 표기가 중국 배송 장면을 드러낸다."},
+    {"image": "post_008__img_002", "decision": "remove", "reason": "상자와 식품 포장에 한자가 크게 보인다."},
+    {"image": "post_008__img_003", "decision": "keep", "reason": "글자 없는 부엌과 끓는 냄비 사진이다."},
+    {"image": "post_009__img_001", "decision": "keep", "reason": "책장과 책상은 자연스럽고 책등 글자는 작아 읽기 어렵다."},
+    {"image": "post_009__img_002", "decision": "keep", "reason": "반려묘·소파·러그가 보이는 일반적인 거실이다."},
+    {"image": "post_009__img_003", "decision": "keep", "reason": "나무 의자와 담요만 보이는 집 안 사진이다."},
+    {"image": "post_010__img_001", "decision": "remove", "reason": "밤거리 상점 간판에 한자가 보인다."},
+    {"image": "post_010__img_002", "decision": "remove", "reason": "책상 위 컵에 붉은 한자가 눈에 띈다."},
+    {"image": "post_010__img_003", "decision": "keep", "reason": "표지나 간판이 없는 밤 도로 사진이다."}
+  ]
+}
